@@ -1,0 +1,48 @@
+{
+  "name": "anythingui-template",
+  "version": "1.0.0",
+  "description": "A reusable Expo/React Native starter template with design system workflow and MCP integration",
+  "main": "expo-router/entry",
+  "scripts": {
+    "start": "expo start",
+    "android": "expo start --android",
+    "ios": "expo start --ios",
+    "web": "expo start --web",
+    "setup": "node scripts/setup.js",
+    "new:component": "node scripts/generate-component.js",
+    "new:screen": "node scripts/generate-screen.js",
+    "lint": "eslint . --ext .ts,.tsx",
+    "lint:fix": "eslint . --ext .ts,.tsx --fix",
+    "format": "prettier --write \"**/*.{ts,tsx,json,md}\"",
+    "type-check": "tsc --noEmit"
+  },
+  "dependencies": {
+    "expo": "~52.0.0",
+    "expo-router": "~4.0.0",
+    "expo-status-bar": "~2.0.0",
+    "react": "18.3.1",
+    "react-native": "0.76.5",
+    "react-native-paper": "^5.12.5",
+    "react-native-safe-area-context": "4.12.0",
+    "react-native-screens": "~4.3.0",
+    "@react-native-async-storage/async-storage": "2.0.0",
+    "@supabase/supabase-js": "^2.39.7",
+    "@tanstack/react-query": "^5.28.4",
+    "expo-linear-gradient": "~14.0.1",
+    "expo-haptics": "~14.0.0",
+    "lucide-react-native": "^0.447.0",
+    "zustand": "^5.0.2",
+    "zod": "^3.22.4",
+    "react-native-svg": "15.8.0"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.25.2",
+    "@types/react": "~18.3.12",
+    "typescript": "~5.3.3",
+    "eslint": "^8.57.0",
+    "@typescript-eslint/eslint-plugin": "^6.21.0",
+    "@typescript-eslint/parser": "^6.21.0",
+    "prettier": "^3.2.5"
+  },
+  "private": true
+}

@@ -1,0 +1,227 @@
+# [Project Name] Design System
+
+> **Status:** Template - Replace with your actual design system
+>
+> **How to use:** Run the `/generate-style-guide` command or manually update this file based on your design
+
+---
+
+## Overview
+
+[Brief description of the design philosophy and principles]
+
+---
+
+## Color Palette
+
+### Primary Colors
+```
+Primary: #007AFF
+  - Used for: Primary actions, CTAs, important UI elements
+  - Variants:
+    - Primary Light: #4DA8FF
+    - Primary Dark: #0055B3
+```
+
+### Secondary Colors
+```
+Secondary: #5856D6
+```
+
+### Accent Colors
+```
+Accent: #FF9500
+```
+
+### Semantic Colors
+```
+Success: #34C759
+Warning: #FF9500
+Error: #FF3B30
+Info: #007AFF
+```
+
+### Neutral Colors
+```
+Background: #FFFFFF
+Surface: #F2F2F7
+Text Primary: #000000
+Text Secondary: rgba(0, 0, 0, 0.6)
+```
+
+---
+
+## Typography
+
+### Font Families
+```
+Body: System (iOS: SF Pro, Android: Roboto)
+```
+
+### Type Scale
+```
+H1 (Display): 32px
+  - Weight: 700 (Bold)
+  - Line height: 40px
+  - Use: Page titles
+
+H2 (Heading): 24px
+  - Weight: 600 (Semibold)
+  - Line height: 32px
+
+Body: 16px
+  - Weight: 400 (Regular)
+  - Line height: 24px
+```
+
+---
+
+## Spacing System
+
+### Scale (8px base)
+```
+xs:   4px  - Tight spacing
+sm:   8px  - Compact spacing
+md:   16px - Default spacing
+lg:   24px - Section spacing
+xl:   32px - Major section breaks
+2xl:  48px - Page-level spacing
+3xl:  64px - Hero sections
+```
+
+---
+
+## Component Styles
+
+### Button
+
+**Variants:**
+- Primary: Background #007AFF, Text White
+- Secondary: Background #5856D6, Text White
+- Ghost: Transparent background, Border #007AFF
+
+**Sizes:**
+- Small: 10px 16px padding
+- Medium: 12px 24px padding (default)
+- Large: 16px 32px padding
+
+**Border Radius:** 12px
+
+### Card
+
+**Styling:**
+- Background: Surface color
+- Border radius: 16px
+- Padding: 16px
+- Shadow: Elevation level 2
+
+---
+
+## Shadows & Elevation
+
+```
+Level 1 (Subtle):
+  shadowOffset: { width: 0, height: 1 }
+  shadowOpacity: 0.05
+  shadowRadius: 2
+
+Level 2 (Default):
+  shadowOffset: { width: 0, height: 2 }
+  shadowOpacity: 0.1
+  shadowRadius: 8
+
+Level 3 (Elevated):
+  shadowOffset: { width: 0, height: 4 }
+  shadowOpacity: 0.15
+  shadowRadius: 16
+```
+
+---
+
+## Animations & Transitions
+
+```
+Timing: 200ms (quick), 300ms (default), 500ms (slow)
+Easing: ease-in-out
+Common transitions: opacity, transform, backgroundColor
+```
+
+---
+
+## Border Radius
+
+```
+Small: 8px (inputs, small buttons)
+Medium: 12px (buttons, chips)
+Large: 16px (cards, containers)
+Extra Large: 24px (modals, bottom sheets)
+Circle: 9999px (avatars, icon buttons)
+```
+
+---
+
+## Opacity & Transparency
+
+```
+High emphasis: 0.87
+Medium emphasis: 0.6
+Disabled: 0.38
+Divider: 0.12
+```
+
+---
+
+## Common StyleSheet Patterns
+
+### Container
+```tsx
+container: {
+  flex: 1,
+  backgroundColor: colors.background,
+  padding: spacing.md,
+}
+```
+
+### Text Styles
+```tsx
+title: {
+  fontSize: typography.fontSize.h1,
+  fontWeight: typography.fontWeight.bold,
+  color: colors.text.primary,
+}
+```
+
+---
+
+## Example Component Code
+
+### Button Component
+```tsx
+<Button variant="primary" size="medium" onPress={handlePress}>
+  Click Me
+</Button>
+```
+
+### Card Component
+```tsx
+<Card>
+  <Text style={styles.title}>Card Title</Text>
+  <Text style={styles.body}>Card content goes here</Text>
+</Card>
+```
+
+---
+
+## Design References
+
+- Figma: [Add link]
+- Mobbin: [Add link]
+- Other: [Add link]
+
+---
+
+## Version History
+
+| Version | Date | Changes |
+|---------|------|---------|
+| 1.0.0   | TBD  | Initial design system |
